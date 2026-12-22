@@ -1,0 +1,3 @@
+Below are {n_docs} news articles about {topic}. Write a single, integrated summary of approximately {target_words} words that combines the information from all of the articles. Do not summarize the articles one at a time, and do not refer to individual articles.
+
+{documents}

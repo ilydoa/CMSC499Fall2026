@@ -1,0 +1,16 @@
+frame,name,subsets_with_frame,kept_llm:blended,added_llm:blended,kept_llm:perdoc,added_llm:perdoc,kept_lexrank,added_lexrank,kept_random,added_random,kept_frame_max,added_frame_max
+1,Economic,8,1.0,0,1.0,0,1.0,0,0.875,0,1.0,0
+2,Capacity and Resources,7,0.5714285714285714,0,0.42857142857142855,0,0.2857142857142857,0,0.42857142857142855,1,0.7142857142857143,0
+3,Morality,2,0.5,3,0.0,2,0.0,1,0.0,1,0.0,1
+4,Fairness and Equality,3,1.0,4,1.0,3,0.3333333333333333,1,0.6666666666666666,1,1.0,1
+5,"Legality, Constitutionality, Jurisdiction",8,1.0,0,1.0,0,1.0,0,1.0,0,0.875,0
+6,Policy Prescription and Evaluation,8,1.0,0,1.0,0,0.875,0,1.0,0,1.0,0
+7,Crime and Punishment,7,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1
+8,Security and Defense,4,1.0,0,0.75,1,0.75,2,1.0,2,0.5,0
+9,Health and Safety,4,0.25,3,0.0,2,0.5,1,0.25,0,0.5,2
+10,Quality of Life,6,0.8333333333333334,2,0.8333333333333334,1,0.6666666666666666,1,0.8333333333333334,2,0.8333333333333334,2
+11,Cultural Identity,6,0.5,0,0.16666666666666666,0,0.16666666666666666,0,0.5,0,0.5,0
+12,Public Sentiment,6,0.6666666666666666,0,0.8333333333333334,0,0.6666666666666666,0,0.5,0,0.6666666666666666,0
+13,Political,7,1.0,0,1.0,0,0.8571428571428571,0,0.8571428571428571,0,0.8571428571428571,0
+14,External Regulation and Reputation,2,1.0,1,1.0,2,1.0,2,1.0,1,1.0,2
+15,Other,3,0.0,0,0.0,0,0.0,1,0.0,0,0.0,0

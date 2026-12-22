@@ -1,0 +1,110 @@
+<!--
+ Label Studio labeling config: K-12 cellphone policy framing corpus.
+
+ Paste into: Project > Settings > Labeling Interface > Code.
+
+ Four annotation layers on one screen:
+1. frames      - span-level, multi-label, overlapping allowed
+2. primary_frame - one per document
+3. title_frame   - frame carried by the headline/title alone
+4. stance        - PRO / CRIT / NEU / MIX toward restriction
+
+ Codes are the current framing codebook. Replace names and add/remove as the
+ codebook stabilizes, but note that CHANGING A CODE NAME AFTER ANNOTATION
+ STARTS will orphan existing labels - bump codebook_version and record which
+ documents were done under which version.
+
+ Hotkeys are assigned so the common frames sit on the home row digits.
+-->
+
+<View>
+
+  <!--
+    One variable per tag. Label Studio resolves the whole `value` string as a
+    single data key, so "$publisher - $pub_date" is read as a field NAME, not
+    as a template, and import fails with "key is expected in task data".
+  -->
+  <Header value="$title"/>
+  <Header value="$publisher"/>
+  <Header value="$pub_date"/>
+  <Header value="$genre"/>
+  <Header value="$actor_type"/>
+
+  <!-- Sticky toolbar for span labels -->
+  <View style="position: sticky; top: 0; z-index: 100; background: #ffffff; padding: 0.5em 0 0.75em; border-bottom: 1px solid #d9d9d9; margin-bottom: 1em;">
+    <Header value="Frame spans (select text, then a code)" size="5"/>
+    <Labels name="frames" toName="doc" showInline="true">
+      <Label value="ACAD" background="#1f77b4" hotkey="1"/>
+      <Label value="ATT"  background="#ff7f0e" hotkey="2"/>
+      <Label value="MH"   background="#d62728" hotkey="3"/>
+      <Label value="SOC"  background="#2ca02c" hotkey="4"/>
+      <Label value="SAFE" background="#9467bd" hotkey="5"/>
+      <Label value="PAR"  background="#8c564b" hotkey="6"/>
+      <Label value="STUD" background="#e377c2" hotkey="7"/>
+      <Label value="EQ"   background="#7f7f7f" hotkey="8"/>
+      <Label value="ENF"  background="#bcbd22" hotkey="9"/>
+      <Label value="TEA"  background="#17becf" hotkey="0"/>
+      <Label value="COST" background="#aec7e8"/>
+      <Label value="PRIV" background="#ffbb78"/>
+      <Label value="DLIT" background="#98df8a"/>
+      <Label value="GOV"  background="#ff9896"/>
+      <Label value="RES"  background="#c5b0d5"/>
+      <Label value="DISC" background="#c49c94"/>
+    </Labels>
+  </View>
+
+  <View style="display:flex; gap: 1.5em;">
+
+    <!-- Document text (independently scrollable) -->
+    <View style="width:68%; max-height: 70vh; overflow-y: auto; padding-right: 0.75em;">
+      <Text name="doc" value="$text"/>
+    </View>
+
+    <!-- Document-level questions -->
+    <View style="width:32%; max-height: 70vh; overflow-y: auto;">
+
+      <Header value="Primary frame (the document's dominant frame)"/>
+      <Choices name="primary_frame" toName="doc" choice="single"
+               showInLine="true" required="true">
+        <Choice value="ACAD"/>  <Choice value="ATT"/>
+        <Choice value="MH"/>    <Choice value="SOC"/>
+        <Choice value="SAFE"/>  <Choice value="PAR"/>
+        <Choice value="STUD"/>  <Choice value="EQ"/>
+        <Choice value="ENF"/>   <Choice value="TEA"/>
+        <Choice value="COST"/>  <Choice value="PRIV"/>
+        <Choice value="DLIT"/>  <Choice value="GOV"/>
+        <Choice value="RES"/>   <Choice value="DISC"/>
+        <Choice value="NONE"/>
+      </Choices>
+
+      <Header value="Title frame (from the title ALONE — ignore the body)"/>
+      <Choices name="title_frame" toName="doc" choice="multiple"
+               showInLine="true" required="true">
+        <Choice value="ACAD"/>  <Choice value="ATT"/>
+        <Choice value="MH"/>    <Choice value="SOC"/>
+        <Choice value="SAFE"/>  <Choice value="PAR"/>
+        <Choice value="STUD"/>  <Choice value="EQ"/>
+        <Choice value="ENF"/>   <Choice value="TEA"/>
+        <Choice value="COST"/>  <Choice value="PRIV"/>
+        <Choice value="DLIT"/>  <Choice value="GOV"/>
+        <Choice value="RES"/>   <Choice value="DISC"/>
+        <Choice value="NONE"/>
+      </Choices>
+
+      <Header value="Stance toward restricting phones"/>
+      <Choices name="stance" toName="doc" choice="single"
+               showInLine="true" required="true">
+        <Choice value="PRO"/>
+        <Choice value="CRIT"/>
+        <Choice value="NEU"/>
+        <Choice value="MIX"/>
+      </Choices>
+
+      <Header value="Notes (boundary cases, candidate new frames)"/>
+      <TextArea name="notes" toName="doc" rows="4" editable="true"
+                maxSubmissions="1"
+                placeholder="Anything the codebook does not cover yet"/>
+
+    </View>
+  </View>
+</View>

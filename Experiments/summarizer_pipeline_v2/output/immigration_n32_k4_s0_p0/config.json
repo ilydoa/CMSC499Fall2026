@@ -1,0 +1,19 @@
+{
+  "run_id": "immigration_n32_k4_s0_p0",
+  "issue": "immigration",
+  "n": 32,
+  "k": 4,
+  "sample_seed": 0,
+  "partition_seed": 0,
+  "n_partitions": 1,
+  "pool_size": 6143,
+  "duplicates_removed": 0,
+  "sampling": "uniform random without replacement",
+  "frame_rules": {
+    "sentence_frames": "frame (X.0) and headline (X.1) spans, any overlap",
+    "union": "frame marked by any annotator",
+    "agreed": "frame marked by >= 2 annotators in the same sentence",
+    "primary": "MFC primary_frame field; per-annotator X.2 spans in subset_frames"
+  },
+  "created": "2026-11-18T19:38:38+00:00"
+}

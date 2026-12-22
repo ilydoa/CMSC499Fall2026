@@ -1,0 +1,3 @@
+Below are {n_docs} news articles about {topic}. Write a single summary of these articles in approximately {target_words} words.
+
+{documents}

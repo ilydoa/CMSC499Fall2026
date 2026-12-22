@@ -1,0 +1,126 @@
+Document Stances:
+Pro (PRO): The document is in favor of K-12 school cell phone bans.
+Critical (CRIT): The document is against K-12 school cell phone bans.
+Neutral (NEU): The document takes no stance/is neither in favor or against cell phone bans.
+Mixed (MIX): The document’s position on K-12 school cell phone bans is conditional (ex: in favor of classroom bans but not bell-to-bell/full day bans)
+
+Issue-Specific Frame Explanations
+Academic Performance (ACAD)
+
+Any implication tying cell phone bans to the academic performance and achievement of students
+This could include discussion of grades, test scores, standardized testing, academic capabilities
+Does not include discussion of student attention or behavior in the classroom, which falls under the attention and distraction frame
+“Shrinking attention span” would not count as academic performance
+Can come from a teacher, student, parent voice
+
+Attention and Distraction (ATT)
+
+The impact on student attention and distraction in classroom environments
+Including discussion of students not paying attention to lessons, missing content because they were distracted by their phones, etc
+Might include mentions of teacher authority and workload frame because it often overlaps with classroom management concerns
+
+Mental Health (MH)
+
+Discussion of how cell phones and cell policies impact students’ mental wellbeing 
+includes cyberbullying, social harms, as well as mentions of self-esteem, anxiety, depression, etc
+Bullying would count as mental health when discussed relative to the victim and how it impacts them. 
+Includes mentions of “social media addiction”
+
+Social Development (SOC)
+
+How phones impact students’ social growth, development, and capabilities
+Could include discussions of impact of phone use on friendships, relationships, social interaction
+For example: “students are spending more time online/less time in the real world developing friendships”
+Bullying could count as social development instead of mental health if it is framed as a part of the bully’s lacking social development due to cell phone considerations
+Includes mentions of “online drama” and “social media gossip”
+
+Safety and Emergency communication (SAFE)
+
+Parents’ ability to get in contact with their children relative to cell phone restrictions
+Specifically when discussed in the context of unsafe or emergency situations at school or in the community
+Might include mentions of gun violence or school violence, natural disasters, family emergencies, and more
+For example “If there is a school lockdown, I want to be able to get in touch with my kid so I know they’re safe..”
+Does not include mentions of non-emergency communication. Ex: “I want to coordinate pickup logistics with my kid…”
+
+Student Autonomy (STUD)
+
+Students’ right and autonomy to make decisions for themselves
+Discussion of cell phone restrictions in the context of impediments on students’ liberty and independence, control, choice
+Highlighting student voices and perspectives
+Common in an anti-bans stance document
+For example: “students should be able to make their own decisions about their personal device use”
+
+Parental Authority (PAR)
+
+Parent’s rights, authority, and say in their children’s device use
+Any framing around a parent’s decision-making power or parental role 
+This may overlap with safety and emergency communication
+Includes non-emergency communication, ex: “I want to coordinate after school transportation…”
+Includes parental authority/concern on wanting to limit device use as well
+For example “The parent should be able to decide what their child’s phone rules are…”
+
+Equity and Accessibility (EQ)
+
+Discussion of cell phone policy in regards to how it impacts equitable treatment of student, or accessibility of school environments
+Could include discussion of disabled students needing access to technology for better academic performance/accomodations, or to get in contact with family/medical assistance in cases of medical need
+Could also discuss unequal behavior between students of different demographic backgrounds in the context of cell phone restrictions, or discuss how students of one background maybe be disparately targeted or impacted more than others
+Could include discussion of race, gender, disability, etc
+
+Enforcement (ENF)
+
+The actual practice of enforcing the cell phone bans (operational)
+Can discuss effectiveness of enforcement and whether the rules successfully result in reduced phone use and more student success
+For example: “Banning phones doesn’t actually get students to put them away because teachers can’t enforce the policies..” 
+Could include: “this policy works because..”; what are variables that contribute to desired outcomes
+Could include something that’s already been done
+Doesn’t require data; observation focused insights on effectiveness vs non effectiveness count
+
+Teacher Authority and Workload (TEA)
+
+Teacher’s ability and authority to set rules in their own classroom, jurisdiction over their students
+Often seen with a pro-restriction stance
+Discussion of classroom management, low teacher respect, teachers needing more support, teacher roles needing more authority over students
+For example “As a teacher, I don’t have bandwidth to teach my lesson and deal with distracted students on their phone to ensure they learn..”
+Does not include interviews of what teachers think; needs more than just being a “teacher’s perspective”
+
+Cost and Resources (COST)
+
+The monetary cost or resources needed to put cell phone restriction policies in place
+This can be a critical consideration of cell phone restriction policies
+Might include discussions of cost to the district, in both personnel and materials cost to effectively carry out bans
+Can include discussions of physical and digital means to restrict phone use, such as phone lock packets
+For example: “The cost of phone packets to the district outweighs the benefit of trying to keep students off their phones…”
+
+Privacy (PRIV)
+
+Discussion of cell phone policies relative to the privacy of students
+Cell phones considered as students’ private information and property 
+May come with the implication that schools should not have jurisdiction over them
+For example: “Students should have a say over their own devices, because it contains their private information…”
+
+Digital Literacy (DLIT)
+
+How cell phones or policies impact student’s ability to navigate digital devices and environments
+Cell phones discussed relative to students’ ability to learn responsible device use, time management skills, good digital strategies
+For example: “teach responsible use of devices instead of banning them”
+
+Local Control vs State Mandate (GOV)
+
+Local district/school control over their own policies versus state/national level policies
+This frame may capture the tension between who can and should be making decisions on schools’ behalf, and local power vs concentrated central power
+For example: “It should be up to the schools, not the state, what cell restrictions they want to implement….”
+County, state, federal level examples or comparisons (ex: Maryland looking to other states’ legislation examples), invokes authority
+
+Research and Evidence (RES)
+
+Any evidence-based or research-based discussion of cell policies
+Research reports, statistics, aggregated surveys/results/summaries
+For example: “Research found that X out of X school districts have implemented this policy…”
+
+Discipline (DIS)
+
+The consequences and discipline students face when in violation of cell phone policies
+Consider as what happens to the student who breaks cell phone rules
+Could include confiscation ladders, retrieval fees, suspension, DAEP placement
+How schools define the offense
+This frame should focus on consequences; discussion of disparate effects becomes an equity and accessibility frame

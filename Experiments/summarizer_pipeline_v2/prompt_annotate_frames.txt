@@ -1,0 +1,23 @@
+You will read a text about {topic}. Identify every framing dimension that is present in the text. A framing dimension is present if any part of the text discusses {topic} from that perspective, even briefly.
+
+Framing dimensions:
+1. Economic: costs, benefits, or other financial and economic implications.
+2. Capacity and Resources: whether there are enough physical, human, or financial resources, or the capacity of existing systems.
+3. Morality: religious or ethical implications, or what is morally right or wrong.
+4. Fairness and Equality: whether laws, punishments, rewards, or resources are distributed fairly or equally; the balance between the rights or interests of individuals or groups.
+5. Legality, Constitutionality, Jurisdiction: laws, legal rights and freedoms, court cases, constitutional questions, or which authority has jurisdiction.
+6. Policy Prescription and Evaluation: specific policies proposed to address a problem, or whether existing policies will work or are working.
+7. Crime and Punishment: violations of laws or policies, enforcement, and their consequences, such as arrests or sentencing.
+8. Security and Defense: threats to the security or welfare of individuals, communities, or the nation, and efforts to defend against them.
+9. Health and Safety: health care, illness, disease, sanitation, injury, or public safety.
+10. Quality of Life: effects on people's wealth, mobility, access to resources, happiness, family and social life, or ease of daily life.
+11. Cultural Identity: the social norms, traditions, values, and customs of a culture or group.
+12. Public Sentiment: the attitudes and opinions of the general public, including polls, protests, and demographic views.
+13. Political: politics and politicians, including elections, campaigns, partisan conflict, lobbying, and attempts to win votes or support.
+14. External Regulation and Reputation: relations with other nations or states, foreign policy, international agreements, or a country's or state's reputation.
+15. Other: any framing that does not fit the dimensions above.
+
+Return the numbers of all dimensions present in the text.
+
+TEXT:
+{text}
